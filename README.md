@@ -16,7 +16,7 @@
 
 How can a retail business monitor completed orders, identify revenue concentration and prioritize operational improvements through executive reporting?
 
-Originally developed as the final project for the Business Intelligence course at Talento Tech, this academic case study was subsequently refined for my professional portfolio using Python-based data validation, integration and executive reporting. It is a practice project, not a commercial client engagement. The dataset covers January 31 to December 30, 2024. Source provenance, currency and publication permission remain unconfirmed.
+Originally developed as the final project for the Business Intelligence course at Talento Tech, this academic case study was subsequently refined for my professional portfolio using Python-based data validation, integration and executive reporting. It is a practice project, not a commercial client engagement. The dataset covers January 31 to December 30, 2024. Monetary values are expressed in Argentine pesos (ARS), as confirmed by the project author. Source provenance and publication permission remain unconfirmed.
 
 ## Key findings
 
@@ -26,10 +26,10 @@ Originally developed as the final project for the Business Intelligence course a
 
 | Completed order value | Average completed ticket | Completed units |
 |---:|---:|---:|
-| 87,729.89 | 34.77 | 8,834 |
+| ARS 87,729.89 | ARS 34.77 | 8,834 |
 
 - Meat accounts for 26.8% of completed order value; Buenos Aires accounts for 36.5%.
-- Pending orders represent 14,985.96 in catalog-based value across 467 transactions.
+- Pending orders represent ARS 14,985.96 in catalog-based value across 467 transactions.
 - Non-cash methods account for 81.45% of completed transactions (including cards, bank transfer and Mercado Pago).
 - All 326 observed customers have more than one completed transaction; this is a dataset observation, not a retention estimate.
 
@@ -61,7 +61,13 @@ To reproduce locally, install `pip install -r requirements.txt` and place author
 
 ## Dashboard
 
-The original academic Looker Studio report contains four pages: overview, monthly performance, category and region, and payment behavior. The corrected source is prepared; the interactive dashboard redesign and validation are pending. The figures in this README come from the corrected Python analysis, not a newly published dashboard.
+The redesigned Looker Studio report uses a consolidated Google Sheets source and covers four pages: Executive Overview, Sales Performance, Category & Regional Analysis, and Payment Analysis. Final export and public viewing access are pending verification. The dashboard adds a value-based Digital Sales Share metric (81.84% in the development report), distinct from the count-based non-cash transaction share above. Static insights describe the unfiltered period.
+
+## Technical documentation
+
+- [Data dictionary](documentation/data_dictionary.md)
+- [KPI definitions](documentation/kpi_definitions.md)
+- [Methodology and validation](documentation/methodology.md)
 
 ## Recommendations
 
@@ -71,4 +77,4 @@ The original academic Looker Studio report contains four pages: overview, monthl
 
 ## Limitations
 
-Order value uses catalog prices, not verified accounting revenue. Currency, dataset origin and publication rights are unconfirmed. No cost, margin, acquisition or conversion data are available. Customer IDs are pseudonymous; do not publish individual-level data without permission. Keep the repository private pending authorization.
+Order value uses catalog prices, not verified accounting revenue. Dataset origin and publication rights are unconfirmed. Existing notebook charts may retain legacy currency labels. No cost, margin, acquisition or conversion data are available. Customer IDs are pseudonymous; do not publish individual-level data without permission. The repository is currently public; review existing outputs and confirm authorization before promoting or publishing additional data.
