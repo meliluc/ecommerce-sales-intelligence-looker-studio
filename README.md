@@ -16,7 +16,7 @@
 
 How can a retail business monitor completed orders, identify revenue concentration and prioritize operational improvements through executive reporting?
 
-Originally developed as the final project for the Business Intelligence course at Talento Tech, this academic case study was subsequently refined for my professional portfolio using Python-based data validation, integration and executive reporting. It is a practice project, not a commercial client engagement. The dataset covers January 31 to December 30, 2024. Monetary values are expressed in Argentine pesos (ARS), as confirmed by the project author. Source provenance and publication permission remain unconfirmed.
+Originally developed as the final project for the Business Intelligence course at Talento Tech, this academic case study was subsequently refined for my professional portfolio using Python-based data validation, integration and executive reporting. It is a practice project, not a commercial client engagement. The dataset covers January 31 to December 30, 2024. Monetary values are expressed in Argentine pesos (ARS), as confirmed by the project author. Source provenance and permission to redistribute the case-study material remain unconfirmed.
 
 ## Key findings
 
@@ -61,7 +61,16 @@ To reproduce locally, install `pip install -r requirements.txt` and place author
 
 ## Dashboard
 
-The redesigned Looker Studio report uses a consolidated Google Sheets source and covers four pages: Executive Overview, Sales Performance, Category & Regional Analysis, and Payment Analysis. Final export and public viewing access are pending verification. The dashboard adds a value-based Digital Sales Share metric (81.84% in the development report), distinct from the count-based non-cash transaction share above. Static insights describe the unfiltered period.
+The redesigned Looker Studio report uses a consolidated Google Sheets source and covers four pages: Executive Overview, Sales Performance, Category & Regional Analysis, and Payment Analysis. The final four-page PDF export has been reviewed against the notebook's reference totals. The dashboard includes a dynamic Order Completion Rate and a value-based Digital Sales Share (81.84%), distinct from the count-based non-cash transaction share above. All reference KPIs are calculated for the full available observation period, not a complete calendar year.
+
+| Dashboard page | Analytical focus |
+|---|---|
+| Executive Overview | Completed sales, units, orders, average order value and completion rate |
+| Sales Performance | Monthly sales trend and ranking; top and bottom products |
+| Category & Regional Analysis | Category sales, regional revenue share and consolidated performance |
+| Payment Analysis | Digital sales share, payment-method mix and monthly payment-type trends |
+
+The report is complete as a static presentation. Public viewing access, interactive filters and reset behavior still require a live test. PDF and screenshot publication is subject to confirmation of permission to share aggregate case-study results. Static insights describe the unfiltered observation period.
 
 ## Technical documentation
 
@@ -77,4 +86,4 @@ The redesigned Looker Studio report uses a consolidated Google Sheets source and
 
 ## Limitations
 
-Order value uses catalog prices, not verified accounting revenue. Dataset origin and publication rights are unconfirmed. Existing notebook charts may retain legacy currency labels. No cost, margin, acquisition or conversion data are available. Customer IDs are pseudonymous; do not publish individual-level data without permission. The repository is currently public; review existing outputs and confirm authorization before promoting or publishing additional data.
+Order value uses catalog prices, not verified accounting revenue. Dataset origin and publication rights are unconfirmed. Existing notebook charts may retain legacy currency labels. No cost, margin, acquisition or conversion data are available. Customer IDs are pseudonymous; do not publish individual-level data without permission. The repository is currently public. No original datasets are committed in the current tree; the notebook outputs are aggregate. Confirm authorization before promoting the case study or publishing the final report assets.
