@@ -8,7 +8,7 @@
 
 ![Looker Studio](https://img.shields.io/badge/Looker%20Studio-0F4C5C?style=flat-square) ![Python](https://img.shields.io/badge/Python-16857D?style=flat-square) ![Pandas](https://img.shields.io/badge/Pandas-64748B?style=flat-square)
 
-[Results](#key-findings) · [Workflow](#analysis-workflow) · [Dashboard](#dashboard) · [Report](reports/sales_executive_summary.pdf)
+[Results](#key-findings) · [Workflow](#analysis-workflow) · [Dashboard](#dashboard) · [Dashboard PDF](reports/ecommerce_sales_dashboard_2024.pdf) · [Executive summary](reports/sales_executive_summary.pdf)
 
 </div>
 
@@ -16,7 +16,7 @@
 
 How can a retail business monitor completed orders, identify revenue concentration and prioritize operational improvements through executive reporting?
 
-Originally developed as the final project for the Business Intelligence course at Talento Tech, this academic case study was subsequently refined for my professional portfolio using Python-based data validation, integration and executive reporting. It is a practice project, not a commercial client engagement. The dataset covers January 31 to December 30, 2024. Monetary values are expressed in Argentine pesos (ARS), as confirmed by the project author. Source provenance and permission to redistribute the case-study material remain unconfirmed.
+Originally developed as the final project for the Business Intelligence course at Talento Tech, this academic case study was subsequently refined for my professional portfolio using Python-based data validation, integration and executive reporting. It is a practice project, not a commercial client engagement. The dataset covers January 31 to December 30, 2024. Monetary values are expressed in Argentine pesos (ARS), as confirmed by the project author. The project author confirmed permission to share the aggregate dashboard PDF and page images for portfolio use. Original source files are not distributed.
 
 ## Key findings
 
@@ -61,16 +61,20 @@ To reproduce locally, install `pip install -r requirements.txt` and place author
 
 ## Dashboard
 
+[**View the complete four-page dashboard (PDF)**](reports/ecommerce_sales_dashboard_2024.pdf)
+
+![Executive Overview dashboard with five KPIs](dashboard/01_executive_overview.png)
+
 The redesigned Looker Studio report uses a consolidated Google Sheets source and covers four pages: Executive Overview, Sales Performance, Category & Regional Analysis, and Payment Analysis. The final four-page PDF export has been reviewed against the notebook's reference totals. The dashboard includes a dynamic Order Completion Rate and a value-based Digital Sales Share (81.84%), distinct from the count-based non-cash transaction share above. All reference KPIs are calculated for the full available observation period, not a complete calendar year.
 
 | Dashboard page | Analytical focus |
 |---|---|
-| Executive Overview | Completed sales, units, orders, average order value and completion rate |
-| Sales Performance | Monthly sales trend and ranking; top and bottom products |
-| Category & Regional Analysis | Category sales, regional revenue share and consolidated performance |
-| Payment Analysis | Digital sales share, payment-method mix and monthly payment-type trends |
+| [Executive Overview](dashboard/01_executive_overview.png) | Completed sales, units, orders, average order value and completion rate |
+| [Sales Performance](dashboard/02_sales_performance.png) | Monthly sales trend and ranking; top and bottom products |
+| [Category & Regional Analysis](dashboard/03_category_regional_analysis.png) | Category sales, regional revenue share and consolidated performance |
+| [Payment Analysis](dashboard/04_payment_analysis.png) | Digital sales share, payment-method mix and monthly payment-type trends |
 
-The report is complete as a static presentation. Public viewing access, interactive filters and reset behavior still require a live test. PDF and screenshot publication is subject to confirmation of permission to share aggregate case-study results. Static insights describe the unfiltered observation period.
+The report is complete as a static presentation. Public viewing access, interactive filters and reset behavior still require a live test. The published PDF and four page images contain aggregate results only. Static insights describe the unfiltered observation period.
 
 ## Technical documentation
 
@@ -86,4 +90,4 @@ The report is complete as a static presentation. Public viewing access, interact
 
 ## Limitations
 
-Order value uses catalog prices, not verified accounting revenue. Dataset origin and publication rights are unconfirmed. Existing notebook charts may retain legacy currency labels. No cost, margin, acquisition or conversion data are available. Customer IDs are pseudonymous; do not publish individual-level data without permission. The repository is currently public. No original datasets are committed in the current tree; the notebook outputs are aggregate. Confirm authorization before promoting the case study or publishing the final report assets.
+Order value uses catalog prices, not verified accounting revenue. Full dataset provenance and redistribution rights for original files remain unconfirmed. Existing notebook charts may retain legacy currency labels. No cost, margin, acquisition or conversion data are available. Customer IDs are pseudonymous; do not publish individual-level data without permission. The repository is currently public. No original datasets are committed in the current tree; the notebook outputs are aggregate. Permission to share this aggregate dashboard and its page images was confirmed by the project author; raw and individual-level data remain excluded.
