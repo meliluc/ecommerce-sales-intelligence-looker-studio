@@ -13,4 +13,4 @@ Full-period reference values for the 2024 academic case study. Monetary values a
 
 The notebook validates unique transaction IDs, so summing the completed flag counts completed transactions. Completion rate requires all statuses in its denominator; do not apply a completed-only filter. Digital sales share is value-based and differs from the notebook's non-cash completed transaction share (81.45%), which is count-based. Ratios with no eligible denominator should be treated as unavailable.
 
-All six reference KPI values were cross-checked against the four-page Looker Studio PDF export. Interactive filter behavior and the progress-bar rendering remain to be verified. Static insights refer to the unfiltered full period.
+All six reference KPI values were cross-checked against the four-page Looker Studio PDF export. The final static export's progress bar displays 84.10% on a 0–100% scale. Digital sales share classifies Mercado Pago, bank transfers and credit/debit cards as digital; cash is separate. The ratio reconciles to completed sales. Interactive filter behavior and reset controls remain to be verified. Static insights refer to the unfiltered full period.
